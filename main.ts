@@ -702,7 +702,7 @@ const solvers = ids.map((id) => makeSolver(parseCube(readFileSync(join(I, id, 'c
 // for every cube, then further slices to the cubes whose current solution
 // is longest. Budgets count search nodes, never the clock, so both
 // executions of the entry write identical bytes.
-const TOTAL_NODES = 55000000;
+const TOTAL_NODES = 36000000;
 for (const s of solvers) s.step(3000000);
 let used = solvers.reduce((a, s) => a + s.nodes, 0);
 while (used < TOTAL_NODES) {
